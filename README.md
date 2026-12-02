@@ -2,7 +2,7 @@
 
 Bu proje, makine öğrenmesinde sıkça kullanılan **Iris veri seti** üzerinde **Temel Bileşenler Analizi (PCA)** uygular. Uygulamanın çalışması **Aspect Oriented Programming (AOP)** ile izlenir: metod süreleri ölçülür, veri doğrulanır, işlem adımları loglanır, hatalar tek bir yerden yönetilir ve performans metrikleri toplanır.
 
-> **Grup Üyeleri:** Zekeriya Yusuf Cezlan – 1250505031 · Faruk Can Ünal – 1250505032 · Emre Alemdar – 
+> **Grup Üyeleri:** Zekeriya Yusuf Cezlan – 1250505031 · Faruk Can Ünal – 1250505032 · Emre Alemdar – 1250505063
 
 ---
 
