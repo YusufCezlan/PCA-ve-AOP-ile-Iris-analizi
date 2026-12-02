@@ -1,0 +1,22 @@
+
+PERFORMANS RAPORU (AOP @Timed)  -  2026-12-02 13:46:59
+------------------------------------------------------------------------------------------------------------------------------------
+Metod                                           Çağrı   Hata   Başarı%   Ort.(ms)    Min(ms)   Maks(ms)  Toplam(ms)     CPU(ms) Bellek KB
+------------------------------------------------------------------------------------------------------------------------------------
+IrisPcaPipeline.run                                 1      0     100.0    487.488    487.488    487.488     487.488     437.500  32286.3
+ChartService.createPcaCharts                        1      0     100.0    435.004    435.004    435.004     435.004     390.625  27564.3
+PcaService.fit                                      2      1      50.0     10.133      0.466     19.801      20.267      15.625   1528.1
+LinearAlgebraService.eigenDecomposition             1      0     100.0     14.888     14.888     14.888      14.888      15.625   1129.8
+DatasetExplorer.describe                            1      0     100.0     10.527     10.527     10.527      10.527       0.000   1407.7
+IrisDataLoader.load                                 3      1      66.7      2.650      0.965      5.355       7.949      31.250    700.6
+ResultExporter.export                               1      0     100.0      5.426      5.426      5.426       5.426       0.000    371.4
+DataPreprocessor.preprocess                         3      1      66.7      1.500      1.166      1.889       4.501       0.000    482.8
+LinearAlgebraService.project                        2      1      50.0      0.346      0.089      0.602       0.691       0.000     57.0
+LinearAlgebraService.reconstruct                    1      0     100.0      0.269      0.269      0.269       0.269       0.000     15.0
+LinearAlgebraService.covariance                     1      0     100.0      0.240      0.240      0.240       0.240       0.000      8.3
+------------------------------------------------------------------------------------------------------------------------------------
+Toplam ölçülen çağrı: 17, başarısız: 4
+Doğrulama kontrolü: 11, başarısız doğrulama: 2
+Hata türlerine göre dağılım: {ArrayIndexOutOfBoundsException=1, DataLoadException=1, DataValidationException=2}
+JVM heap: kullanılan 34.3 MB / toplam 56.0 MB / maks 8128.0 MB
+Not: İç içe çağrılarda dış metodun süresi iç metodların süresini de kapsar.

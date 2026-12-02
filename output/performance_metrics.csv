@@ -1,0 +1,12 @@
+method,calls,failures,avg_ms,min_ms,max_ms,total_ms,cpu_ms,allocated_kb
+DataPreprocessor.preprocess,3,1,1.5002,1.1657,1.8889,4.5006,0.0000,482.8
+ChartService.createPcaCharts,1,0,435.0035,435.0035,435.0035,435.0035,390.6250,27564.3
+LinearAlgebraService.project,2,1,0.3457,0.0893,0.6020,0.6913,0.0000,57.0
+ResultExporter.export,1,0,5.4258,5.4258,5.4258,5.4258,0.0000,371.4
+LinearAlgebraService.covariance,1,0,0.2401,0.2401,0.2401,0.2401,0.0000,8.3
+LinearAlgebraService.reconstruct,1,0,0.2689,0.2689,0.2689,0.2689,0.0000,15.0
+LinearAlgebraService.eigenDecomposition,1,0,14.8882,14.8882,14.8882,14.8882,15.6250,1129.8
+DatasetExplorer.describe,1,0,10.5271,10.5271,10.5271,10.5271,0.0000,1407.7
+PcaService.fit,2,1,10.1335,0.4658,19.8011,20.2669,15.6250,1528.1
+IrisDataLoader.load,3,1,2.6495,0.9651,5.3546,7.9486,31.2500,700.6
+IrisPcaPipeline.run,1,0,487.4884,487.4884,487.4884,487.4884,437.5000,32286.3
